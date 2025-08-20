@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "id": "admin-0001",
+      "email": "admin@demo.local",
+      "password": "Admin1234.",
+      "name": "Admin",
+      "role": "admin",
+      "stripeAccountId": null,
+      "blocked": false,
+      "language": "fr"
+    },
+    {
+      "id": "host-demo-0001",
+      "email": "host@demo.local",
+      "password": "Host1234.",
+      "name": "Hôte Démo",
+      "role": "host",
+      "stripeAccountId": null,
+      "blocked": false,
+      "language": "fr"
+    },
+    {
+      "id": "host-yannis-0001",
+      "email": "yannis.mathlouthi@outlook.fr",
+      "password": "Yannis1234.",
+      "name": "Yannis",
+      "role": "host",
+      "stripeAccountId": null,
+      "blocked": false,
+      "language": "fr"
+    },
+    {
+      "id": "provider-demo-0001",
+      "email": "provider@demo.local",
+      "password": "Provider1234.",
+      "name": "Prestataire Démo",
+      "role": "provider",
+      "stripeAccountId": null,
+      "blocked": false,
+      "language": "fr"
+    },
+    {
+      "id": "traveler-demo-0001",
+      "email": "traveler@demo.local",
+      "password": "Traveler1234.",
+      "name": "Voyageur Démo",
+      "role": "traveler",
+      "stripeAccountId": null,
+      "blocked": false,
+      "language": "fr"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-4x4-001",
+      "hostId": "host-yannis-0001",
+      "title_fr": "Balade en 4x4 dans le désert",
+      "title_en": "4x4 Desert Tour",
+      "price": 120,
+      "location": "Tunis",
+      "category": "activities",
+      "images": [],
+      "rating": 4.7,
+      "ratingsCount": 35,
+      "description_fr": "Explorez les dunes avec un guide expérimenté.",
+      "description_en": "Explore the dunes with an experienced guide."
+    },
+    {
+      "id": "act-cook-001",
+      "hostId": "host-yannis-0001",
+      "title_fr": "Cours de cuisine locale",
+      "title_en": "Local Cooking Class",
+      "price": 60,
+      "location": "Sousse",
+      "category": "activities",
+      "images": [],
+      "rating": 4.5,
+      "ratingsCount": 18,
+      "description_fr": "Apprenez à cuisiner des plats traditionnels avec des locaux.",
+      "description_en": "Learn to cook traditional dishes with locals."
+    },
+    {
+      "id": "act-quad-001",
+      "hostId": "host-demo-0001",
+      "title_fr": "Randonnée en Quad",
+      "title_en": "Quad Adventure",
+      "price": 90,
+      "location": "Djerba",
+      "category": "activities",
+      "images": [],
+      "rating": 4.8,
+      "ratingsCount": 22,
+      "description_fr": "Vivez une expérience unique à travers les dunes en quad.",
+      "description_en": "Experience the thrill of riding across dunes on a quad."
+    }
+  ],
+  "bookings": [],
+  "messages": []
+}

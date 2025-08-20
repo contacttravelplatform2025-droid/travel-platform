@@ -1,0 +1,30 @@
+:root{
+  --bg:#0e0f13; --card:#141720; --muted:#a0a6b8; --brand:#00e0b8; --brand2:#9cffd9; --danger:#ff4d6d;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial;background:radial-gradient(1200px 800px at 80% -20%,#1f2330 0%,#0e0f13 60%), #0e0f13;color:#e6e9f2}
+a{color:var(--brand)}
+.nav{position:sticky;top:0;z-index:10;backdrop-filter: blur(10px); background:rgba(14,15,19,.6); border-bottom:1px solid #1f2230}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:14px 18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px}
+.logo-badge{width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#0b0d12;font-weight:900}
+.spacer{flex:1}
+.lang{background:#151923;border:1px solid #22283a;color:#e6e9f2;border-radius:10px;padding:6px 10px}
+.container{max-width:1100px;margin:28px auto;padding:0 18px}
+.card{background:rgba(20,23,32,.7);border:1px solid #242938;border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.col-4{grid-column:span 4}
+.col-8{grid-column:span 8}
+.col-6{grid-column:span 6}
+.title{font-size:22px;margin:0 0 12px 0}
+input,select,button,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid #2a3042;background:#0f121a;color:#e6e9f2}
+button{cursor:pointer;background:linear-gradient(135deg,var(--brand),var(--brand2));border:0;color:#0b0d12;font-weight:700}
+.ghost{background:transparent;border:1px solid #2a3042;color:#e6e9f2}
+.danger{background:var(--danger);border:0;color:#fff}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{padding:12px;border:1px solid #2a3042;border-radius:12px;display:flex;justify-content:space-between;align-items:center;background:#0f121a}
+.pill{padding:4px 8px;border-radius:999px;border:1px solid #2a3042;color:#a5acc4;font-size:12px}
+.muted{color:#a0a6b8;font-size:14px}
+.hidden{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.footer{opacity:.7;text-align:center;margin:40px 0}
